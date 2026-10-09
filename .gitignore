@@ -1,0 +1,27 @@
+# Binaries and Object Files
+*.exe
+*.o
+*.obj
+*.out
+*.dll
+
+# Dev-C++ IDE files
+*.layout
+*.win
+Makefile.win
+
+# CMake Build Folders
+build/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+
+# Visual Studio / VS Code
+.vscode/
+.vs/
+*.user
+*.suo
+
+# Operating System files
+Thumbs.db
+.DS_Store
