@@ -50,8 +50,8 @@ A rewritten, modern **Tetris** arcade game implemented in **C++** using **OpenGL
 To upload this project to your GitHub:
 
 ```bash
-# 1. Open Terminal/PowerShell in this TETRIS folder
-cd c:\Users\Iman\Desktop\tetris\TETRIS
+# 1. Open Terminal/PowerShell in the project folder
+cd path/to/Tetris-game
 
 # 2. Initialize git repository
 git init
